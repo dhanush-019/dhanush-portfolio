@@ -1,0 +1,63 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #0f172a;
+  color: white;
+  text-align: center;
+  margin: 0;
+}
+
+nav {
+  background: #020617;
+  padding: 15px;
+}
+
+nav a {
+  margin: 15px;
+  color: cyan;
+  text-decoration: none;
+}
+
+.hero {
+  margin-top: 120px;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 10px 20px;
+  background: cyan;
+  color: black;
+  border-radius: 5px;
+}
+
+.card {
+  background: #1e293b;
+  margin: 20px auto;
+  padding: 20px;
+  width: 70%;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+/* Animations */
+.fade-in {
+  animation: fadeIn 2s;
+}
+
+.slide-up {
+  animation: slideUp 2s;
+}
+
+@keyframes fadeIn {
+  from {opacity: 0;}
+  to {opacity: 1;}
+}
+
+@keyframes slideUp {
+  from {transform: translateY(40px);}
+  to {transform: translateY(0);}
+}
